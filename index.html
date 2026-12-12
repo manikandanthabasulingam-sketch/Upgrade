@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A simple, keyboard-friendly calculator." />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="calculator" aria-labelledby="calculator-title">
+        <div class="calculator-header">
+          <p class="eyebrow">Everyday math</p>
+          <h1 id="calculator-title">Calculator</h1>
+        </div>
+        <output class="display" data-display aria-live="polite" aria-label="Calculator display: 0">0</output>
+        <div class="keys" data-keys>
+          <button class="function" data-key="AC" type="button">AC</button>
+          <button class="function" data-key="+/−" type="button" aria-label="Toggle positive or negative">+/−</button>
+          <button class="function" data-key="%" type="button">%</button>
+          <button class="operator" data-key="÷" type="button" aria-label="Divide">÷</button>
+          <button data-key="7" type="button">7</button>
+          <button data-key="8" type="button">8</button>
+          <button data-key="9" type="button">9</button>
+          <button class="operator" data-key="×" type="button" aria-label="Multiply">×</button>
+          <button data-key="4" type="button">4</button>
+          <button data-key="5" type="button">5</button>
+          <button data-key="6" type="button">6</button>
+          <button class="operator" data-key="−" type="button" aria-label="Subtract">−</button>
+          <button data-key="1" type="button">1</button>
+          <button data-key="2" type="button">2</button>
+          <button data-key="3" type="button">3</button>
+          <button class="operator" data-key="+" type="button" aria-label="Add">+</button>
+          <button class="zero" data-key="0" type="button">0</button>
+          <button data-key="." type="button">.</button>
+          <button class="equals" data-key="=" type="button" aria-label="Equals">=</button>
+        </div>
+        <p class="hint">Use your keyboard or tap the buttons</p>
+      </section>
+    </main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
